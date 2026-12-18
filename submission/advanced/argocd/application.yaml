@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/BertinMK/glo4008-tp2-manifests.git
+    repoURL: https://github.com/BertinMK/glo7008-4008-TP2.git
     targetRevision: main
     path: submission
   destination:
